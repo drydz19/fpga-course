@@ -1,0 +1,17 @@
+# Vivado generated files
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+xsim.dir/
+# keep bitstreams out too; they can be rebuilt
+*.bit
+*.bin
